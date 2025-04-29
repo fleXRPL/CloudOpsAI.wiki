@@ -12,7 +12,7 @@
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/GIALaboratory/CloudOpsAI.git
+git clone https://github.com/fleXRPL/CloudOpsAI.git
 cd CloudOpsAI
 ```
 
