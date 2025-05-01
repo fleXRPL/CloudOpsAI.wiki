@@ -1,7 +1,9 @@
 # CloudOpsAI Documentation
 
 <p align="left">
-  <img src="https://github.com/fleXRPL/CloudOpsAI/blob/main/images/CloudOpsAI_WIKI.jpeg" alt="CloudOpsAI WIKI Logo" width="600"/>
+  <img src="https://github.com/fleXRPL/CloudOpsAI/blob/main/images/CloudOpsAI.png" width="400" alt="CloudOpsAI Logo" style="max-width: 100%; height: auto;"/>
+  <p align="center">
+</p>
   <!-- Fallback in case relative path doesn't work -->  
   <!-- <img src="https://raw.githubusercontent.com/fleXRPL/CloudOpsAI/main/images/CloudOpsAI_WIKI.jpeg" alt="CloudOpsAI Logo" width="600"/> -->
 </p>
