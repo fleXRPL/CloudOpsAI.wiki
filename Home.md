@@ -1,12 +1,6 @@
 # CloudOpsAI Documentation
 
-<p align="left">
-  <img src="https://github.com/fleXRPL/CloudOpsAI/blob/main/images/CloudOpsAI.png" width="400" alt="CloudOpsAI Logo" style="max-width: 100%; height: auto;"/>
-  <p align="center">
-</p>
-  <!-- Fallback in case relative path doesn't work -->  
-  <!-- <img src="https://raw.githubusercontent.com/fleXRPL/CloudOpsAI/main/images/CloudOpsAI_WIKI.jpeg" alt="CloudOpsAI Logo" width="600"/> -->
-</p>
+![CloudOpsAI Logo](https://raw.githubusercontent.com/fleXRPL/CloudOpsAI/a2e42308e9411f6a5fe5f504f8cd345e485e639a/images/CloudOpsAI.png)
 
 Welcome to the CloudOpsAI documentation. This AI-powered NOC agent transforms traditional operations into an intelligent, automated system.
 
